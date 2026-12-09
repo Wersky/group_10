@@ -1,0 +1,17 @@
+1559
+{
+  agriculture: 29,
+  'air-quality': 48,
+  bees: 7,
+  'climate-control': 21,
+  computer: 47,
+  geiger: 15,
+  'home-security': 11,
+  'human-activity': 18,
+  misc: 95,
+  energy: 86,
+  water: 60,
+  temperature: 528,
+  unknown: 354,
+  weather: 240
+}

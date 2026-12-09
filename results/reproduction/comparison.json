@@ -1,0 +1,368 @@
+{
+  "R1_total": {
+    "ours": {
+      "channels": 9077,
+      "charts": 37989,
+      "distinct_authors": 6496
+    },
+    "paper": {
+      "visualizations": 37989,
+      "users": 6511
+    },
+    "chart_deviation": "+0.0%",
+    "author_deviation": "-0.2%"
+  },
+  "R2_type": {
+    "total": 37989,
+    "distribution": {
+      "line": 30216,
+      "unknown": 2658,
+      "spline": 1782,
+      "status": 1466,
+      "map": 1110,
+      "column": 588,
+      "video": 99,
+      "step": 38,
+      "bar": 32
+    }
+  },
+  "R3_category_type": {
+    "categories": {
+      "agriculture": {
+        "charts": 130,
+        "line_share": 0.7231,
+        "distinct_types": 5,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 94,
+          "unknown": 18,
+          "spline": 7,
+          "status": 6,
+          "map": 5
+        }
+      },
+      "air-quality": {
+        "charts": 215,
+        "line_share": 0.6977,
+        "distinct_types": 7,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 150,
+          "map": 19,
+          "spline": 16,
+          "column": 13,
+          "unknown": 9,
+          "status": 7,
+          "video": 1
+        }
+      },
+      "bees": {
+        "charts": 35,
+        "line_share": 0.5714,
+        "distinct_types": 4,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 20,
+          "spline": 12,
+          "unknown": 2,
+          "column": 1
+        }
+      },
+      "climate-control": {
+        "charts": 102,
+        "line_share": 0.6667,
+        "distinct_types": 7,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 68,
+          "unknown": 16,
+          "spline": 8,
+          "map": 4,
+          "status": 3,
+          "column": 2,
+          "video": 1
+        }
+      },
+      "computer": {
+        "charts": 176,
+        "line_share": 0.7784,
+        "distinct_types": 8,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 137,
+          "status": 14,
+          "unknown": 11,
+          "map": 5,
+          "column": 4,
+          "spline": 3,
+          "step": 1,
+          "video": 1
+        }
+      },
+      "energy": {
+        "charts": 487,
+        "line_share": 0.6612,
+        "distinct_types": 8,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 322,
+          "unknown": 65,
+          "spline": 29,
+          "column": 24,
+          "map": 22,
+          "status": 19,
+          "video": 5,
+          "bar": 1
+        }
+      },
+      "geiger": {
+        "charts": 87,
+        "line_share": 0.5977,
+        "distinct_types": 6,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 52,
+          "unknown": 12,
+          "map": 11,
+          "column": 5,
+          "status": 4,
+          "spline": 3
+        }
+      },
+      "home-security": {
+        "charts": 35,
+        "line_share": 0.7143,
+        "distinct_types": 5,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 25,
+          "spline": 4,
+          "unknown": 4,
+          "map": 1,
+          "status": 1
+        }
+      },
+      "human-activity": {
+        "charts": 90,
+        "line_share": 0.8444,
+        "distinct_types": 5,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 76,
+          "column": 4,
+          "map": 4,
+          "status": 4,
+          "unknown": 2
+        }
+      },
+      "misc": {
+        "charts": 396,
+        "line_share": 0.7803,
+        "distinct_types": 9,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 309,
+          "spline": 26,
+          "unknown": 20,
+          "column": 16,
+          "status": 12,
+          "map": 10,
+          "video": 1,
+          "step": 1,
+          "bar": 1
+        }
+      },
+      "temperature": {
+        "charts": 2266,
+        "line_share": 0.703,
+        "distinct_types": 8,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 1593,
+          "unknown": 280,
+          "spline": 128,
+          "map": 115,
+          "status": 103,
+          "column": 32,
+          "video": 12,
+          "bar": 3
+        }
+      },
+      "unknown": {
+        "charts": 1545,
+        "line_share": 0.8019,
+        "distinct_types": 9,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 1239,
+          "unknown": 101,
+          "status": 62,
+          "spline": 59,
+          "map": 50,
+          "video": 13,
+          "column": 13,
+          "bar": 6,
+          "step": 2
+        }
+      },
+      "water": {
+        "charts": 284,
+        "line_share": 0.6972,
+        "distinct_types": 8,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 198,
+          "column": 23,
+          "spline": 18,
+          "status": 14,
+          "unknown": 13,
+          "map": 12,
+          "video": 3,
+          "step": 3
+        }
+      },
+      "weather": {
+        "charts": 1555,
+        "line_share": 0.7119,
+        "distinct_types": 8,
+        "top_type": "line",
+        "line_is_top": true,
+        "types": {
+          "line": 1107,
+          "map": 156,
+          "spline": 93,
+          "unknown": 91,
+          "status": 52,
+          "column": 50,
+          "video": 5,
+          "step": 1
+        }
+      }
+    },
+    "paper_claim_1": "每个应用类别都偏好 line 图",
+    "check_1_all_favor_line": true,
+    "check_1_exceptions": [],
+    "paper_claim_2": "没有任何类别的图表类型少于 4 种",
+    "check_2_min_types": 4,
+    "check_2_pass": true,
+    "unknown_type": {
+      "count": 2658,
+      "share": 0.07,
+      "paper_share": 0.032
+    }
+  },
+  "R4_category": {
+    "distribution": {
+      "unlabeled": 7518,
+      "temperature": 528,
+      "unknown": 354,
+      "weather": 240,
+      "misc": 95,
+      "energy": 86,
+      "water": 60,
+      "air-quality": 48,
+      "computer": 47,
+      "agriculture": 29,
+      "climate-control": 21,
+      "human-activity": 18,
+      "geiger": 15,
+      "home-security": 11,
+      "bees": 7
+    }
+  },
+  "R5_per_channel": {
+    "distribution_top": {
+      "0": 22,
+      "1": 1719,
+      "2": 1687,
+      "3": 1266,
+      "4": 1164,
+      "5": 597,
+      "6": 713,
+      "7": 517,
+      "8": 1031,
+      "9": 279,
+      "10": 78
+    },
+    "share_1_or_2": 0.3752,
+    "share_zero": 0.0024,
+    "max_charts_in_one_channel": 11,
+    "mean_charts": 4.185
+  },
+  "R6_description": {
+    "channels_with_description": 4252,
+    "description_rate_all": 0.4684,
+    "english_channels": 2462,
+    "english_with_description": 1557,
+    "description_rate_english": 0.6324
+  },
+  "R7_language": {
+    "distribution": {
+      "en": 2462,
+      "it": 599,
+      "pt": 423,
+      "id": 385,
+      "fr": 383,
+      "pl": 340,
+      "no": 301,
+      "es": 292,
+      "de": 274,
+      "ca": 236,
+      "af": 220,
+      "et": 203,
+      "sq": 194,
+      "cy": 194,
+      "ro": 188,
+      "nl": 188,
+      "da": 177,
+      "sl": 159,
+      "fi": 155,
+      "ko": 155
+    },
+    "english_ratio": 0.2712,
+    "paper_english_ratio": 0.3,
+    "paper_en_count": 1942,
+    "our_en_count": 2462
+  },
+  "R8_per_author": {
+    "distinct_authors": 6496,
+    "mean_channels_per_author": 1.397,
+    "authors_with_1_channel": 5323,
+    "max_channels_one_author": 205,
+    "top_authors": [
+      [
+        "adrionics",
+        205
+      ],
+      [
+        "ecaprovn1234",
+        88
+      ],
+      [
+        "bamboe32",
+        85
+      ],
+      [
+        "hypocrite420",
+        36
+      ],
+      [
+        "conasa",
+        24
+      ]
+    ]
+  }
+}

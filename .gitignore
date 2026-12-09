@@ -1,0 +1,31 @@
+# ---------- 原始数据：体积大（约 144MB），不入版本库 ----------
+# 获取方式见 README.md「数据获取」一节
+data/raw/*
+!data/raw/.gitkeep
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 中间产物 ----------
+*.log
+*.tmp
+_repo/
+_ipynb_checkpoints/
+
+# ---------- 大文件保护 ----------
+*.zip
+*.7z
+*.tar.gz
