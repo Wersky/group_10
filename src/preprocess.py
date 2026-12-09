@@ -118,7 +118,35 @@ def load_categories() -> dict:
     return out
 
 
+def check_raw_data() -> list[str]:
+    """检查 data/raw/ 关键输入是否齐全，返回缺失项列表。
+
+    原始数据约 144MB，不入版本库；缺少时必须在写任何输出前中止，
+    否则会静默产出空表并覆盖仓库里已提交的 CSV。
+    """
+    required_files = ["chart_type.json", "categories.json", "all_charts.txt"]
+    required_dirs = ["json", "feeds"]
+    missing = [f for f in required_files if not (RAW / f).exists()]
+    missing += [d + "/" for d in required_dirs if not (RAW / d).is_dir() or
+                not any((RAW / d).iterdir())]
+    return missing
+
+
 def main():
+    missing = check_raw_data()
+    if missing:
+        print("=" * 70, file=sys.stderr)
+        print("[错误] data/raw/ 缺少必要输入，已中止，未写入任何文件：", file=sys.stderr)
+        for m in missing:
+            print(f"         - {m}", file=sys.stderr)
+        print("", file=sys.stderr)
+        print("原始数据体积约 144MB，未纳入版本库。请先按 README.md「数据获取」一节拉取：", file=sys.stderr)
+        print("  git clone --depth 1 https://github.com/lab11/thingspeak-scraper.git _repo", file=sys.stderr)
+        print("  cd _repo && git config core.longpaths true && git checkout -f HEAD -- .", file=sys.stderr)
+        print("  然后把 json/ feeds/ applications/ categories/ 等复制到 data/raw/", file=sys.stderr)
+        print("=" * 70, file=sys.stderr)
+        sys.exit(1)
+
     OUT.mkdir(parents=True, exist_ok=True)
     RES.mkdir(parents=True, exist_ok=True)
 

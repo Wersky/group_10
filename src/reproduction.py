@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import csv
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -80,7 +81,26 @@ def norm_type(t: str) -> str:
     return t
 
 
+def check_processed() -> list[str]:
+    """检查 data/processed/ 是否已有成员一产出的统一表。"""
+    need = ["channels.csv", "charts.csv"]
+    return [f for f in need if not (PROC / f).exists() or (PROC / f).stat().st_size < 100]
+
+
 def main():
+    missing = check_processed()
+    if missing:
+        print("=" * 70, file=sys.stderr)
+        print("[错误] data/processed/ 缺少统一数据表，已中止：", file=sys.stderr)
+        for m in missing:
+            print(f"         - {m}", file=sys.stderr)
+        print("", file=sys.stderr)
+        print("请先运行数据清洗：", file=sys.stderr)
+        print("  python src/preprocess.py", file=sys.stderr)
+        print("（该步骤需要 data/raw/ 原始数据，获取方式见 README.md）", file=sys.stderr)
+        print("=" * 70, file=sys.stderr)
+        sys.exit(1)
+
     channels, charts = load()
     n_ch = len(channels)
     n_chart = len(charts)
