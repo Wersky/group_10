@@ -1,8 +1,16 @@
+# 项目依赖（Python >= 3.10）
+
 # 成员一：数据清洗与统计复现
-# preprocess.py 仅依赖 Python 标准库，无需额外安装
+# preprocess.py 仅依赖标准库；reproduction.py 需要 matplotlib
 matplotlib>=3.7
 Pillow>=10.0
 
-# 说明
-# - Node.js >= 18 用于运行作者基线脚本 applications_parser.js，非 pip 依赖，需单独安装
-# - pandas 不是本项目依赖；成员二/三做统计扩展时如需可自行引入
+# 成员二：相关性分析
+numpy>=1.24
+scipy>=1.10
+
+# 成员三：可选看板（不安装也不影响全部分析）
+# streamlit>=1.30
+
+# ------------------- 非 pip 依赖 -------------------
+# Node.js >= 18 —— 用于运行作者基线脚本 applications_parser.js

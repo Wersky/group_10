@@ -1,0 +1,54 @@
+{
+  "n_channels": 9049,
+  "excluded_no_field": 28,
+  "field_count": {
+    "mean": 3.802,
+    "median": 3.0,
+    "max": 8,
+    "distribution": {
+      "1.0": 1990,
+      "2.0": 1729,
+      "3.0": 1145,
+      "4.0": 1083,
+      "5.0": 558,
+      "6.0": 763,
+      "7.0": 427,
+      "8.0": 1354
+    }
+  },
+  "chart_count": {
+    "mean": 3.97,
+    "median": 3.0,
+    "max": 11,
+    "p99": 9.0
+  },
+  "correlation_field_vs_chart": {
+    "full_sample": {
+      "pearson_r": 0.9399,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.9367,
+      "spearman_p": 0.0
+    },
+    "trimmed_le_p99": {
+      "pearson_r": 0.94,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.9355,
+      "spearman_p": 0.0
+    },
+    "trimmed_threshold": 9.0,
+    "trimmed_n": 8967
+  },
+  "correlation_chart_vs_coverage": {
+    "full_sample": {
+      "pearson_r": 0.0551,
+      "pearson_p": 1.61e-07,
+      "spearman_rho": 0.1523,
+      "spearman_p": 4.4e-48
+    },
+    "note": "图表数与被可确认覆盖率的秩相关；若不显著，说明「图多」不代表「覆盖准」"
+  },
+  "interpretation": {
+    "primary": "以 Spearman 为主，因图表数呈重尾分布，Pearson 易被长尾主导",
+    "caveat": "相关仅表示数量同步增减，不能推出「每个字段都被单独可视化」"
+  }
+}

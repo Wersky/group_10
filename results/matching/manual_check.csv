@@ -1,0 +1,36 @@
+mapping_status,chart_id,label,mapped_field,verdict,note
+confirmed_semantic,262086-1,Temperature : 002 Room,Temp,correct,标签温度与唯一温度域字段一致
+confirmed_semantic,569930-2,Pressure,"Pressure, mmHg",correct,单位后缀不影响判定
+confirmed_semantic,158388-2,South BME280 Sensor Outside Air Pressure KPa,Pressure,correct,同域仅一个字段
+confirmed_semantic,278460-1,Temperature,Temp,correct,
+confirmed_semantic,393208-3,Temperature [C],Temperature,correct,
+confirmed_semantic,44209-6,"CO₂, ppm",CO2,correct,Unicode 下标归一化后命中
+confirmed_semantic,62233-2,Watertemp. Schuur | Temperatuur ['C],Kamertemp,questionable,标签提到 Schuur，字段中 Schuur 亦为独立字段，可能应为 Schuur
+confirmed_semantic,484895-1,Temperature,temp,correct,
+confirmed_semantic,335496-1,Tomtebo temp,Temp,correct,
+confirmed_semantic,86698-3,Si7021 Relative Humidity (%),Humidity,correct,
+confirmed_semantic,271333-3,Illuminance,Light,correct,照度与光照同域
+confirmed_semantic,360897-3,Water Level (cm),Distance,correct,水位用测距传感器，语义等价
+confirmed_semantic,55136-2,Energiebedarf | Wh,Wattstunden,correct,德语电能需求→瓦时
+confirmed_semantic,542102-3,Press,hPa,correct,单位即压力
+confirmed_semantic,323177-1,Temperatura (°C),Temperatura,correct,
+confirmed_semantic,219771-2,Humid_SF_SFW_H11,Relative Humidity[%RH],correct,
+confirmed_semantic,32932-3,Power | Watts,Socket 1 Power,correct,同前缀多字段中唯一含 power
+confirmed_semantic,77708-6,Cold Cellar Raw Sensor RH,CCsigrh,correct,RH=相对湿度，缩写匹配
+confirmed_semantic,293757-3,Licht Intensiteit lx,Light,correct,荷兰语光照
+confirmed_semantic,287954-1,光照 | 流明(lux),light,correct,中文标签命中
+heuristic_index,403866-3,(无标签),CO2,correct,第3图表→第3字段，符合平台习惯
+heuristic_index,510340-6,(无标签),Alarm,cannot_judge,字段列表被截断，第6项不可见
+heuristic_index,414841-7,(无标签),Signal_Strength_Nor,correct,序号与字段名前缀一致
+heuristic_index,403760-5,(无标签),zal,cannot_judge,字段名含义不明，无外部依据
+heuristic_index,454640-1,(无标签),Temperatura,correct,
+heuristic_index,547428-2,(无标签),Temperature,correct,第2字段确为温度
+heuristic_index,236908-4,(无标签),Carbon Dioxide,correct,第4字段确为 CO2
+heuristic_index,233410-1,(无标签),pressure(bar),correct,频道仅一个字段
+heuristic_index,462188-2,(无标签),Szjh_Visszatero,cannot_judge,匈牙利语缩写，无法判断语义
+heuristic_index,424391-2,(无标签),%,correct,第2字段确为百分比
+heuristic_index,570221-1,(无标签),Field Label 1,correct,唯一字段
+heuristic_index,568193-1,(无标签),Voltage (v),correct,唯一字段
+heuristic_index,234649-4,(无标签),Kaloryfer_P,correct,第4字段一致
+heuristic_index,171844-1,(无标签),Θερμοκρασία,correct,第1字段为希腊语温度
+heuristic_index,400065-8,(无标签),Chaves,cannot_judge,字段为地名列表，第8项不可见

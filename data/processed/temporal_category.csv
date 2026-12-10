@@ -1,0 +1,15 @@
+group_type,group,channel_count,chart_count,charts_per_channel,line_share,distinct_chart_types,mean_count_coverage,mean_confirmed_coverage,missing_chart_type_share,no_description_share,no_field_share
+year,2011-2015,413,2405,5.823,0.2802,9,0.9573,0.1427,0.4915,,
+year,2016,689,4051,5.88,0.8042,8,0.9762,0.1015,0.0765,,
+year,2017,3387,16087,4.75,0.8174,9,0.9702,0.1303,0.0408,,
+year,2018,4564,15369,3.367,0.8502,9,0.9829,0.0651,0.0332,,
+year,missing,24,77,3.208,0.8961,4,,,0.0,,
+category,temperature,528,2266,4.292,0.703,8,0.9694,0.2034,0.1236,0.0,0.0019
+category,weather,240,1555,6.479,0.7119,8,0.9794,0.1859,0.0585,0.0,0.0042
+category,energy,86,487,5.663,0.6612,8,0.9474,0.1151,0.1335,0.0,0.0
+category,water,60,284,4.733,0.6972,8,0.9574,0.2001,0.0458,0.0,0.0
+category,air-quality,48,215,4.479,0.6977,7,0.9783,0.2145,0.0419,0.0,0.0
+category,climate-control,21,102,4.857,0.6667,7,0.9266,0.0833,0.1569,0.0,0.0
+category,computer,47,176,3.745,0.7784,8,0.966,0.0868,0.0625,0.0,0.0
+category,agriculture,29,130,4.483,0.7231,5,0.9741,0.2204,0.1385,0.0,0.0
+category,misc,95,396,4.168,0.7803,9,0.9659,0.0926,0.0505,0.0,0.0

@@ -1,0 +1,76 @@
+{
+  "S1_unknown_type_handling": {
+    "exclude_unknown": {
+      "match": 13266,
+      "mismatch": 639,
+      "undecidable": 15180,
+      "decidable": 13905,
+      "match_rate_on_decidable": 0.954,
+      "decidable_share": 0.4781
+    },
+    "unknown_as_mismatch": {
+      "match": 13266,
+      "mismatch": 1110,
+      "undecidable": 14709,
+      "decidable": 14376,
+      "match_rate_on_decidable": 0.9228,
+      "decidable_share": 0.4943
+    }
+  },
+  "S2_rule_change_language": {
+    "full_multilingual": {
+      "mean_confirmed_coverage": 0.0951,
+      "channels": 9049
+    },
+    "english_only": {
+      "mean_confirmed_coverage": 0.093,
+      "channels": 9049
+    },
+    "delta": 0.0021,
+    "delta_relative": 0.0231,
+    "note": "差值即多语言关键词带来的增量；不到一成说明规则主要靠英文/单位词生效"
+  },
+  "S3_grouping_change": {
+    "split_A_2011_2015_2016_2017_2018": {
+      "2011-2015": 0.2802,
+      "2016": 0.8042,
+      "2017": 0.8174,
+      "2018": 0.8502
+    },
+    "split_B_2015_2016_merged": {
+      "2015-2016": 0.609,
+      "2017": 0.8174,
+      "2018": 0.8502
+    },
+    "split_C_binary": {
+      "early(<=2016)": 0.609,
+      "late(2017-2018)": 0.8334
+    },
+    "conclusion_stable": true,
+    "note": "三种切点下「后期频道 line 占比更高」是否一致"
+  },
+  "resource": {
+    "data_scale": {
+      "channels": 9077,
+      "charts": 37989,
+      "fields": 34404,
+      "mapping_rows": 37989,
+      "processed_csv_mb": {
+        "channels.csv": 1.81,
+        "charts.csv": 4.68,
+        "fields.csv": 0.9,
+        "mapping.csv": 1.65,
+        "matching_metrics.csv": 0.19
+      }
+    },
+    "runtime_seconds_this_module": 0.97,
+    "dependencies": [
+      "python>=3.10",
+      "matplotlib",
+      "scipy",
+      "numpy"
+    ],
+    "memory_note": "全流程按行流式处理，峰值内存约数百 MB；未使用 GPU",
+    "no_model_training": "本项目无训练环节，故不涉及随机种子与训练集划分"
+  }
+}

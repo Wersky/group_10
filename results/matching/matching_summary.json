@@ -1,0 +1,38 @@
+{
+  "channels_evaluated": 9049,
+  "channels_without_fields": 28,
+  "count_coverage": {
+    "mean": 0.9765,
+    "median": 1.0,
+    "note": "C_count = min(V,F)/F，乐观上界，不看内容"
+  },
+  "confirmed_coverage": {
+    "mean": 0.0958,
+    "median": 0.0,
+    "note": "C_map 只计 confirmed_literal/semantic，是保守下界",
+    "channels_with_zero_coverage": 7588,
+    "channels_full_coverage": 402
+  },
+  "type_match": {
+    "match": 13266,
+    "mismatch": 639,
+    "undecidable": 15180,
+    "decidable": 13905,
+    "match_rate_on_decidable": 0.954,
+    "decidable_share": 0.4781,
+    "note": "不可判断的映射不计入分母，但必须同时报告可判断比例"
+  },
+  "manual_check": {
+    "file": "results/matching/manual_check.csv",
+    "confirmed_semantic": {
+      "checked": 20,
+      "correct": 19,
+      "questionable": 1
+    },
+    "heuristic_index": {
+      "checked": 15,
+      "correct": 11,
+      "cannot_judge": 4
+    }
+  }
+}

@@ -61,15 +61,19 @@ def to_int(x):
 
 
 def parse_chart_url(url: str) -> dict:
-    """从图表链接提取类型与字段编号。
+    """从图表链接提取类型、字段线索与**真实图表号**。
 
     ThingSpeak 图表链接形如 /channels/<id>/charts/<n>?type=line&...
-    其中 charts/<n> 的 n 是图表在该频道内的序号（不是字段号），
-    字段号需从 yaxis/title 等参数推断，无法可靠推断时记为 None。
+    注意 charts/<n> 的 n 是图表在频道内的编号，**不等于**该链接在 charts 列表中的位置
+    （实测 17% 的链接两者不一致），因此单独存为 chart_no。
     """
-    info = {"chart_type": None, "field_hint": None}
+    info = {"chart_type": None, "field_hint": None, "chart_no": None}
     if not isinstance(url, str):
         return info
+
+    m = re.search(r"/charts/(\d+)", url)
+    if m:
+        info["chart_no"] = int(m.group(1))
 
     m = re.search(r"[?&]type=([a-zA-Z_]+)", url)
     if m:
@@ -278,6 +282,7 @@ def main():
                 "chart_id": f"{r['channel_id']}-{i}",
                 "channel_id": r["channel_id"],
                 "seq_in_channel": i,
+                "chart_no": info["chart_no"] if info["chart_no"] is not None else "",
                 "chart_type": info["chart_type"] or "",
                 "field_hint": info["field_hint"] or "",
                 "chart_url": url,
@@ -291,7 +296,8 @@ def main():
 
     with (OUT / "charts.csv").open("w", newline="", encoding="utf-8") as fp:
         w = csv.DictWriter(fp, fieldnames=["chart_id", "channel_id", "seq_in_channel",
-                                           "chart_type", "field_hint", "chart_url"])
+                                           "chart_no", "chart_type", "field_hint",
+                                           "chart_url"])
         w.writeheader()
         w.writerows(chart_rows)
     print(f"[4] charts.csv: {len(chart_rows)} 行")
