@@ -186,12 +186,12 @@ def main():
         "channels_evaluated": n,
         "channels_without_fields": len(channels) - n,
         "count_coverage": {
-            "mean": round(sum(all_c_count) / max(n, 1), 4),
+            "mean": round(sum(all_c_count) / max(n, 1), 6),
             "median": round(sorted(all_c_count)[n // 2], 4) if n else None,
             "note": "C_count = min(V,F)/F，乐观上界，不看内容",
         },
         "confirmed_coverage": {
-            "mean": round(sum(all_c_map) / max(n, 1), 4),
+            "mean": round(sum(all_c_map) / max(n, 1), 6),
             "median": round(sorted(all_c_map)[n // 2], 4) if n else None,
             "note": "C_map 只计 confirmed_literal/semantic，是保守下界",
             "channels_with_zero_coverage": sum(1 for x in all_c_map if x == 0),

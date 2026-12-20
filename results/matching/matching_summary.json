@@ -2,12 +2,12 @@
   "channels_evaluated": 9049,
   "channels_without_fields": 28,
   "count_coverage": {
-    "mean": 0.9765,
+    "mean": 0.976466,
     "median": 1.0,
     "note": "C_count = min(V,F)/F，乐观上界，不看内容"
   },
   "confirmed_coverage": {
-    "mean": 0.0958,
+    "mean": 0.095832,
     "median": 0.0,
     "note": "C_map 只计 confirmed_literal/semantic，是保守下界",
     "channels_with_zero_coverage": 7588,
