@@ -42,7 +42,9 @@ group_10/
 ├── dashboard.py             # 可选 Streamlit 看板
 ├── docs/
 │   ├── 三人小组项目分工.md
-│   └── 成员一交付说明.md
+│   ├── 成员一交付说明.md
+│   ├── reports/               # 三份个人报告（docx + pdf）及生成脚本
+│   └── ppt/                   # 答辩 PPT、配图及生成脚本
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -202,7 +204,7 @@ streamlit run dashboard.py     # 只读 results/，秒级启动
 
 | 指标 | 值 | 含义 |
 |---|---|---|
-| **C_count** | **0.977** | `min(V,F)/F`，不看内容，**乐观上界** |
+| **C_count** | **0.976** | `min(V,F)/F`，不看内容，**乐观上界** |
 | **C_map** | **0.096** | 只计可确认映射，**保守下界** |
 
 真实覆盖率介于两者之间。**两者均值相差 10 倍**，说明「图表数量够」完全不能推出「每个字段都被单独可视化」——这是本项目最有价值的发现之一。
@@ -278,3 +280,5 @@ streamlit run dashboard.py     # 只读 results/，秒级启动
 - 论文：<https://github.com/lab11/thingspeak-scraper>（数据与脚本）
 - ThingSpeak 平台：<https://thingspeak.com>
 - 选题指南与分工：`docs/三人小组项目分工.md`
+- 个人报告：`docs/reports/`（三份，答题纸格式，说明见其中的 README）
+- 答辩 PPT：`docs/ppt/第10组_ThingSpeak_答辩PPT.pptx`（12 页；`python docs/ppt/make_charts.py && python docs/ppt/build_ppt.py` 重新生成）

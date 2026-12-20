@@ -9,3 +9,5 @@
 *.jpg binary
 *.pdf binary
 *.docx binary
+*.pptx binary
+*.doc binary
